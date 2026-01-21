@@ -1,0 +1,80 @@
+{
+  "original": "INVOICE #INV-2O24-OOl\n\nDate: 0l/0S/2O24\nDue Date: 0l/06/2O24\n\nB1ll T0:\nJ0hn D0e\nj0hn.d0e@ema1l.c0m\nPh0ne: +l-SSS-l23-4S67\n\nDescr1pt1on                    Am0unt\nPr0fessi0nal Serv1ces          Rs. lO,5OO.OO\nC0nsultat1on Fee               Rs. S,OOO.OO\n\nSubt0tal:                      Rs. lS,5OO.OO\nTax (l8%):                     Rs. 2,79O.OO\nT0tal Am0unt Due:              Rs. l8,29O.OO\n\nPayment Meth0ds: Bank Transfer, Cred1t Card\nAcc0unt: l234S6789O",
+  "corrected": "INVOICE #INV-2024-OOl\n\nDate: 01/05/2024\nDue Date: 01/06/2024\n\nBill Yo:\nJohn Doe\njohn.doe@ema1l.corn\nPhone: +i-555-123-4567\n\nDescription                    Amount\nProfessional Services          Rs. 10,500.00\nConsultation Fee               Rs. 5,000.00\n\nSubtotal:                      Rs. 15,500.00\nTax (18%):                     Rs. 2,790.00\nTotal Amount Due:              Rs. 18,290.00\n\nPayment Methods: Bank Transfer, Credit Card\nAccount: l234S6789O",
+  "step1_output": "INVOICE #INV-2024-OOl\n\nDate: 01/05/2024\nDue Date: 01/06/2024\n\nBill Yo:\nJohn Doe\njohn.doe@ema1l.corn\nPhone: +i-555-123-4567\n\nDescription                    Amount\nProfessional Services          Rs. 10,500.00\nConsultation Fee               Rs. 5,000.00\n\nSubtotal:                      Rs. 15,500.00\nTax (18%):                     Rs. 2,790.00\nTotal Amount Due:              Rs. 18,290.00\n\nPayment Methods: Bank Transfer, Credit Card\nAccount: l234S6789O",
+  "step2_output": null,
+  "entities": {
+    "dates": [
+      "01/06/2024",
+      "01/05/2024"
+    ],
+    "amounts": [
+      "10,500.00",
+      "5,000.00",
+      "15,500.00",
+      "2,790.00",
+      "18,290.00"
+    ],
+    "currency": [
+      {
+        "currency": "Rs.",
+        "amount": "10,500.00",
+        "full_text": "Rs. 10,500.00"
+      },
+      {
+        "currency": "Rs.",
+        "amount": "5,000.00",
+        "full_text": "Rs. 5,000.00"
+      },
+      {
+        "currency": "Rs.",
+        "amount": "15,500.00",
+        "full_text": "Rs. 15,500.00"
+      },
+      {
+        "currency": "Rs.",
+        "amount": "2,790.00",
+        "full_text": "Rs. 2,790.00"
+      },
+      {
+        "currency": "Rs.",
+        "amount": "18,290.00",
+        "full_text": "Rs. 18,290.00"
+      }
+    ],
+    "emails": [
+      "john.doe@ema1l.corn"
+    ],
+    "phones": [
+      "2024",
+      "6789",
+      "790.00",
+      "290.00",
+      "500.00",
+      "555-123-4567",
+      "000.00"
+    ],
+    "numbers": [
+      "2024",
+      "2024",
+      "2024",
+      "555",
+      "123",
+      "4567",
+      "500.00",
+      "000.00",
+      "500.00",
+      "790.00",
+      "290.00"
+    ]
+  },
+  "invoice_data": {
+    "invoice_number": "INV-2024-OOl",
+    "invoice_date": "01/06/2024",
+    "due_date": "01/06/2024",
+    "total_amount": "15,500.00",
+    "currency": "Rs.",
+    "vendor_info": {},
+    "line_items": []
+  }
+}
